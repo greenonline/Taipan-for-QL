@@ -45,6 +45,7 @@ Note: <kbd>CTRL</kbd>+<kbd>SPACE</kbd> to `BREAK`
  - [BBCTaipan](https://github.com/greenonline/BBCTaipan)
  - [PETTaipan](https://github.com/greenonline/PETTaipan)
  - [CP/MTaipan](https://github.com/greenonline/Taipan-for-CP-M)
+ - [PerlTaipan](https://github.com/greenonline/Taipan-in-Perl)
 
 
 ## Longstanding issues with the original Apple II code
